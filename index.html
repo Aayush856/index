@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitLog - Workout & Exercise Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="top">
+        <h1>FitLogs</h1>
+        <h2>Meet your Exercise Buddy</h2>
+        <p>Simple exercise search with images and video tutorials.</p>
+        <button class="scroll-down-btn" onclick="scrollToSearch()">Jump to Search ↓</button>
+    </header>
+
+    <div class="container">
+        <h2>About FitLogs</h2>
+        <p>A fast, clean workout search tool built for gym users who want exercise names, pictures, target muscles, and YouTube tutorials without extra work.</p>
+    </div>
+
+    <div class="container" id="searchSection">
+        <h2>Exercise Search</h2>
+
+        <div class="search-wrapper">
+            <div class="search-box">
+                <input type="text" id="workoutInput" placeholder="Type p or push (e.g., Push-ups, Pull-ups)..." oninput="showSuggestions()">
+                <button onclick="addWorkout()">Search</button>
+            </div>
+            
+            <div id="suggestionsBox" class="suggestions-dropdown"></div>
+        </div>
+
+        <ul id="workoutList"></ul>
+    </div>
+
+    
+    <button id="scrollTopBtn" onclick="scrollToTop()" title="Go to top">↑ Top</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
